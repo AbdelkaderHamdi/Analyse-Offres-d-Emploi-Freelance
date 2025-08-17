@@ -8,7 +8,6 @@ Un notebook Python complet pour analyser les tendances du marché freelance, ide
 - **Identifier les compétences les plus recherchées** et leurs co-occurrences
 - **Visualiser les patterns temporels** de publication d'offres
 - **Créer un système de clustering** pour categoriser les offres
-- **Développer un moteur de recommandation** pour matcher candidats et offres
 - **Générer des insights exploitables** pour freelances et recruteurs
 
 
