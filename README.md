@@ -17,7 +17,7 @@ Un notebook Python complet pour analyser les tendances du marché freelance, ide
 
 1. **Cloner le repository**
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/AbdelkaderHamdi/data-jobs-market-analysis.git
 cd job-market-analysis
 ```
 
